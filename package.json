@@ -1,0 +1,17 @@
+{
+  "name": "booknest",
+  "version": "1.0.0",
+  "description": "BookNest - intentionally vulnerable library catalog (SQL injection CTF target). For authorized SHM workshop use only.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0"
+  }
+}
